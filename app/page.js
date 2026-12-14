@@ -60,7 +60,7 @@ export default function Home() {
       }}
     >
       <Confetti />
-      <h1>🚧 Em Destruição 🚧</h1>
+      <h1>🚧 Em Construção 🚧</h1>
       <p style={{ maxWidth: "40rem", fontSize: "1.25rem", lineHeight: 1.5 }}>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
